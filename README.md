@@ -11,7 +11,7 @@ I'm
                     / /_/ / /_/ (__  ) /_/ / / / /  / /___/ / / / /_/ / /_/ /
                     \____/\__,_/____/\__/_/_/ /_/   \____/_/ /_/\____/\__,_/
 
-                                             Justin Chou.
+                                             Justin Chou
 ```
 
 - 🔭 I’m currently focused on **Blockchain Development** and building/backtesting **Quantitative Trading** strategies.
@@ -19,7 +19,7 @@ I'm
 - 🌱 I’m currently learning more about Zero-Knowledge Proofs and the latest developments in Decentralized Finance (DeFi).
 - 👯 I’m open to collaborating on open-source blockchain projects or innovative quant models.
 - 💬 Ask me about anything related to **Blockchain, Quantitative Trading, and AI-driven entrepreneurship**.
-- 📫 How to reach me: <justinchou1221@gmail.com>
+- 📫 How to reach me via email: <justinchou1221@gmail.com>
 
 [![Justin Chou's GitHub stats](https://github-readme-stats.vercel.app/api?username=justinchou&show_icons=true&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)
 
